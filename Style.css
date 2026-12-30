@@ -1,0 +1,11 @@
+ header {
+    background-color: #dfdfdf;
+    padding: 10px;
+    text-align: center;
+}
+
+div {
+    max-width: 250%;
+    height: auto;
+    text-align: center;
+}
