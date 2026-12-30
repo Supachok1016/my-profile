@@ -2,10 +2,10 @@
     background-color: #dfdfdf;
     padding: 10px;
     text-align: center;
-}
+}/*เพิ่มสไตล์สำหรับ header */
 
 div {
     max-width: 250%;
     height: auto;
     text-align: center;
-}
+}/*เพิ่มสไตล์สำหรับ div */
